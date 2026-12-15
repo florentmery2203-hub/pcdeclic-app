@@ -1,5 +1,5 @@
 // Service worker : l'app fonctionne hors ligne (cache d'abord, puis réseau).
-const CACHE = "pcdeclic-v3"; // augmenter à chaque mise à jour du site
+const CACHE = "pcdeclic-v4"; // augmenter à chaque mise à jour du site
 const FILES = ["./", "index.html", "app.css", "app.js", "data.js", "manifest.json", "icon.svg", "icon-192.png", "icon-512.png"];
 
 self.addEventListener("install", e => {
